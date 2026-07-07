@@ -1,0 +1,38 @@
+# -*- coding: utf-8 -*-
+
+{
+    'name': 'Account Follow-Up',
+    'version': '17.0.2.0.4',
+    'category': 'Accounting',
+    'description': """Account Follow-Up provides customer payment follow-up management for Odoo 17 Community.""",
+    'summary': """Customer payment follow-up management for Odoo 17 Community.""",
+    'author': 'HEXolution DX',
+    'license': 'LGPL-3',
+    'website': 'https://hex-solution.com/',
+    'maintainer': 'HEXolution DX',
+    'support': 'support@hex-solution.com',
+    'contributors': [
+        'Ghayth Ali <ghayth.ali@hex-solution.com>',
+        'Moustafe Ali <moustafa.ali.engineer@gmail.com>',
+        'Saleh Ali <saleh.ali.engineer@gmail.com>',
+    ],
+    'price': 0.0,
+    'currency': 'USD',
+    'depends': ['account', 'mail'],
+    'data': [
+        'security/security.xml',
+        'security/ir.model.access.csv',
+        'data/data.xml',
+        'wizard/followup_print_view.xml',
+        'wizard/followup_results_view.xml',
+        'views/followup_view.xml',
+        'views/account_move.xml',
+        'views/partners.xml',
+        'views/report_followup.xml',
+        'views/reports.xml',
+        'views/followup_partner_view.xml',
+        'report/followup_report.xml',
+    ],
+    'demo': [],
+    'images': [],
+}
