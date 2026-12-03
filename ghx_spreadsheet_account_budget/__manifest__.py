@@ -8,7 +8,7 @@ The Budgets dashboard of the Finance section: the planned, expected and actual e
 of the confirmed budgets, the share of the plan used, and the budget by budgetary position.
     """,
     'sequence': '1',
-    'author': 'HEXolution DX, Odoo Mates',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',

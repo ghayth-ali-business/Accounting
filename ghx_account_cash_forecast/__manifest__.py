@@ -9,7 +9,7 @@ by month from the due dates of the open customer invoices and vendor bills, the 
 the recurring payments and the expected items entered by hand (salaries, rent, loans, taxes...).
     """,
     'sequence': '1',
-    'author': 'HEXolution DX, Odoo Mates',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',

@@ -61,9 +61,11 @@ with patch.object(provider_type, "_get_json", return_value=stale):
     stale_row, = rate_model.search(domain + [("name", "=", stale_date)])
     assert stale_row.company_rate == 0.5
     assert usd._convert(100, eur, company, conversion_date) == float(rounded)
-    # This Community build applies rates strictly before the conversion date.
     same_day_amount = usd._convert(100, eur, company, source_date)
-    assert same_day_amount == 50.0
+    has_ghx_policy = env['ir.module.module'].search_count([
+        ('name', '=', 'ghx_currency_rate_update'), ('state', '=', 'installed'),
+    ])
+    assert same_day_amount == (float(rounded) if has_ghx_policy else 50.0)
 
 snapshot = rate_model.search(domain).read(["name", "rate", "rate_source"])
 with patch.object(provider_type, "_get_json", return_value={"message": "Simulated provider outage"}):
@@ -75,6 +77,7 @@ with patch.object(provider_type, "_get_json", return_value={"message": "Simulate
 evidence = {
     "provider": "Frankfurter", "raw_response": payload, "pair": "USD/EUR",
     "effective_date": str(source_date), "stored_rate": row.company_rate,
+    "policy": "inclusive GHX" if has_ghx_policy else "reference",
     "conversion_date": str(conversion_date), "eur_per_100_usd": str(rounded),
     "source_day_conversion_after_backfill": same_day_amount, "duplicate_same_row": True,
     "stale_does_not_replace_latest": True, "failed_response_does_not_write": True,

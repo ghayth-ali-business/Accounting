@@ -112,7 +112,9 @@ class CurrencyRevaluation(models.TransientModel):
         for (account, partner, currency), group in groups.items():
             if currency.is_zero(group['amount_currency']):
                 continue
-            revalued = currency._convert(group['amount_currency'], company_currency, company, self.date)
+            revalued = currency.with_context(ghx_require_historical_rate=True)._convert(
+                group['amount_currency'], company_currency, company, self.date,
+            )
             adjustment = company_currency.round(revalued - group['balance'])
             if company_currency.is_zero(adjustment):
                 continue

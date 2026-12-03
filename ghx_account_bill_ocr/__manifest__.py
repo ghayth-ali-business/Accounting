@@ -12,7 +12,7 @@ scans and the photos with Tesseract. Each bill posted teaches the module where t
 its bills are booked.
     """,
     'sequence': '1',
-    'author': 'HEXolution DX, Odoo Mates',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',

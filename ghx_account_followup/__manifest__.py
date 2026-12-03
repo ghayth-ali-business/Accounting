@@ -5,7 +5,7 @@
     'description': """Customer payment follow-ups: reminders by email and letter, customer statements, promises to pay,
 disputed invoices and follow-up plans per customer.""",
     'summary': """Customer payment follow-ups and reminders""",
-    'author': 'HEXolution DX, Odoo Mates, Odoo S.A',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',

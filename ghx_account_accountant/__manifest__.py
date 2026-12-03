@@ -14,16 +14,12 @@
                    'Account Lock Date, Fiscal Year and Period Closing, Cheque Printing, '
                    'Automatic Currency Rates, Accounting Dashboard, Vendor Bill OCR',
     'sequence': 1,
-    'author': 'HEXolution DX, Odoo Mates, Odoo SA',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',
     'license': 'LGPL-3',
-    'contributors': [
-        'Ghayth Ali <ghayth.ali@hex-solution.com>',
-        'Moustafe Ali <moustafa.ali.engineer@gmail.com>',
-        'Saleh Ali <saleh.ali.engineer@gmail.com>',
-    ],
+    'contributors': ['HEXolution DX <support@hex-solution.com>'],
     'depends': [
         'ghx_account_pdf_reports',
         'ghx_print_journal_entry',

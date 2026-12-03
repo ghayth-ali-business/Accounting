@@ -89,7 +89,7 @@ Pos  Bezeichnung                    Menge    Einzelpreis      Betrag
                                      Gesamtbetrag             243,95 €
 """
 NO_IDENTIFIER = """
-Lakeside Catering
+Parity Catering Services
 Catering for the staff party
 
 Reference          Payable
@@ -98,7 +98,7 @@ LC-2026-118        Dated  04/03/2026
 Buffet for 40 people, drinks included          Sum to pay   1,800.00
 """
 NO_IDENTIFIER_NEXT = """
-Lakeside Catering
+Parity Catering Services
 Catering for the board meeting
 
 Reference          Payable

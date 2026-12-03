@@ -1,6 +1,6 @@
 {
     'name': 'HEXolution Budget Management',
-    'author': 'HEXolution DX, Odoo Mates, Odoo SA',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',

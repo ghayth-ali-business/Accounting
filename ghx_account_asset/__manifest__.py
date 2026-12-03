@@ -1,11 +1,11 @@
 {
     'name': 'HEXolution Asset Management',
-    'version': '20.0.2.4.3',
-    'author': 'HEXolution DX, Odoo Mates, Odoo SA',
+    'version': '20.0.2.4.4',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',
-    'depends': ['account'],
+    'depends': ['account', 'ghx_currency_rate_update'],
     'description': """Manage assets owned by a company or a person.
         Keeps track of depreciation's, and creates corresponding journal entries""",
     'summary': 'Odoo 20 Assets Management',

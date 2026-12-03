@@ -1,6 +1,6 @@
 {
     'name': 'HEXolution Automatic Currency Rates',
-    'version': '20.0.1.1.2',
+    'version': '20.0.1.1.3',
     'category': 'Accounting',
     'summary': 'Update the exchange rates automatically from the European Central Bank, Frankfurter, '
                'Open Exchange Rates, ExchangeRate-API or the official rates of 36 central banks',
@@ -12,7 +12,7 @@ Arabia, the UAE, Turkey, Poland, Brazil, Canada, Australia and Singapore), with 
 main one does not quote.
     """,
     'sequence': '1',
-    'author': 'HEXolution DX, Odoo Mates',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',

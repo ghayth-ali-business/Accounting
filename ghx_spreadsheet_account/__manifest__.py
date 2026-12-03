@@ -10,7 +10,7 @@ year, the profit and loss by month, the balance sheet with its ratios, the recei
 bank and cash movements, all computed from the account types so that they work with any chart of accounts.
     """,
     'sequence': 1,
-    'author': 'HEXolution DX, Odoo Mates',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',

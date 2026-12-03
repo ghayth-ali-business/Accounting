@@ -43,7 +43,7 @@ class TestBillOcr(AccountTestInvoicingCommon):
         cls.company = cls.company_data['company']
         cls.company.om_bill_ocr_mode = 'auto'
         cls.journal = cls.company_data['default_journal_purchase']
-        cls.env.ref('base.EUR').active = True
+        cls.setup_other_currency('EUR', rates=[('2025-01-01', 0.8)])
         cls.tax_19 = cls.env['account.tax'].create({
             'name': 'Vorsteuer 19%', 'amount': 19.0, 'amount_type': 'percent', 'type_tax_use': 'purchase',
             'company_id': cls.company.id,
@@ -126,6 +126,10 @@ class TestBillOcr(AccountTestInvoicingCommon):
         company_b = self.setup_other_company(name='OCR Company B')['company']
         company_b.om_bill_ocr_mode = 'auto'
         self.env.user.company_ids |= company_b
+        self.env['res.currency.rate'].create({
+            'currency_id': self.env.ref('base.EUR').id, 'company_id': company_b.id,
+            'name': '2025-01-01', 'rate': 0.75,
+        })
         tax_b = self.env['account.tax'].with_company(company_b).create({
             'name': 'Vorsteuer 19% B', 'amount': 19.0, 'amount_type': 'percent', 'type_tax_use': 'purchase',
             'company_id': company_b.id,
@@ -200,7 +204,7 @@ class TestBillOcr(AccountTestInvoicingCommon):
         self.assertEqual(second.om_ocr_state, 'done', second.om_ocr_to_check)
 
     def test_a_vendor_without_identifier_is_learned(self):
-        caterer = self.env['res.partner'].create({'name': 'Lakeside Catering', 'company_id': False})
+        caterer = self.env['res.partner'].create({'name': 'Parity Catering Services', 'company_id': False})
         bill = self._upload(bills.NO_IDENTIFIER)
         # found by its name, its fields not labeled the usual way
         self.assertEqual(bill.partner_id, caterer)
@@ -216,10 +220,10 @@ class TestBillOcr(AccountTestInvoicingCommon):
         profile = self.env['om.bill.ocr.profile'].search([('partner_id', '=', caterer.id)])
         self.assertEqual(profile.anchor_ref, 'Reference')
         self.assertEqual(profile.anchor_amount_total, 'Sum to pay')
-        self.assertIn('Lakeside Catering', profile._match_keys())
+        self.assertIn('Parity Catering Services', profile._match_keys())
 
         # its next bill: renamed in the database, the letterhead still tells it
-        caterer.name = 'Lakeside Catering Ltd (Events)'
+        caterer.name = 'Parity Catering Services Ltd (Events)'
         second = self._upload(bills.NO_IDENTIFIER_NEXT)
         self.assertEqual(second.partner_id, caterer)
         self.assertEqual(second.om_ocr_data['found_by'], 'learned')
@@ -228,7 +232,7 @@ class TestBillOcr(AccountTestInvoicingCommon):
 
     def test_the_date_order_of_a_vendor_is_learned(self):
         self.env['res.lang']._activate_lang('en_US')
-        caterer = self.env['res.partner'].create({'name': 'Lakeside Catering', 'company_id': False})
+        caterer = self.env['res.partner'].create({'name': 'Parity Catering Services', 'company_id': False})
         bill = self._upload(bills.NO_IDENTIFIER)
         # en_US reads 04/03/2026 as April 3, and says the date is to be checked
         self.assertEqual(bill.invoice_date, date(2026, 4, 3))

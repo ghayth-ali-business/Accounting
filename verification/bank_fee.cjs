@@ -39,14 +39,28 @@ async function runCase(page, origin, suiteModule, fixture, item, delayed, log) {
     const firstSeen = barrier();
     const secondSeen = barrier();
     const secondDelivered = barrier();
+    const olderListSeen = barrier();
+    const releaseOlderList = barrier();
+    const olderListDelivered = barrier();
     let feeRequests = 0;
     let validationRequests = 0;
     let traceActive = false;
+    let holdOlderList = false;
     const add = (event, details = {}) => log.events.push({ event, at: Date.now(), ...details });
     const pattern = "**/web/dataset/call_kw/account.bank.statement.line/**";
     const observe = async (route) => {
         const request = route.request();
         const params = request.postDataJSON()?.params || {};
+        if (holdOlderList && params.method === "om_bank_rec_search_transactions" &&
+            params.kwargs?.search === item.prefix && params.kwargs?.state === "to_reconcile") {
+            olderListSeen.release();
+            const response = await route.fetch();
+            await releaseOlderList.wait;
+            add("older To Reconcile search delivered after new filter");
+            await route.fulfill({ response });
+            olderListDelivered.release();
+            return;
+        }
         const id = params.args?.[0]?.[0];
         if (id !== item.fee && id !== item.receipt) return route.continue();
         if (traceActive && params.method === "om_bank_rec_validate" && id === item.fee) validationRequests++;
@@ -137,11 +151,24 @@ async function runCase(page, origin, suiteModule, fixture, item, delayed, log) {
         assert.equal(validationRequests, 1, "Repeated clicks must send one validation");
         traceActive = false;
         await page.reload();
+        holdOlderList = delayed;
         await page.locator(".o_om_bank_rec_search").fill(item.prefix);
+        if (holdOlderList) {
+            await Promise.race([
+                olderListSeen.wait,
+                page.waitForTimeout(10000).then(() => { throw new Error("Missing debounced bank search"); }),
+            ]);
+        }
         await page.locator("button[data-filter=reconciled]").click();
         await feeRow.click();
         await feeHeader.getByText(fixture.partner_name, { exact: true }).waitFor();
+        if (holdOlderList) {
+            releaseOlderList.release();
+            await olderListDelivered.wait;
+        }
         log.records = await records(page, origin, item);
+        assert(await feeHeader.getByText(fixture.partner_name, { exact: true }).isVisible(),
+            "The older To Reconcile search must leave the selected Reconciled transaction visible");
         const { fee, receipt, invoice, move, lines } = log.records;
         assert.equal(invoice.amount_residual, 0);
         assert(receipt.is_reconciled && fee.is_reconciled);
@@ -162,6 +189,7 @@ async function runCase(page, origin, suiteModule, fixture, item, delayed, log) {
     } finally {
         first.release();
         second.release();
+        releaseOlderList.release();
         await page.unroute(pattern, observe);
         page.off("response", watchResponse);
     }

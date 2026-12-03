@@ -432,7 +432,7 @@ class AccountBankStatementLine(models.Model):
         if proposal.get('partner_id') and proposal['partner_id'] != self.partner_id.id:
             self.partner_id = proposal['partner_id']
 
-        lines = self._om_prepare_proposal_lines(proposal)
+        lines = self.with_context(ghx_require_historical_rate=True)._om_prepare_proposal_lines(proposal)
         if not lines:
             raise UserError(_('Select journal items to match or add a counterpart first.'))
         matched_amls = self.env['account.move.line'].union([aml for _vals, aml in lines])

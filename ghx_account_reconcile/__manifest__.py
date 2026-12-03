@@ -1,16 +1,16 @@
 {
     'name': 'HEXolution Reconciliation',
-    'version': '20.0.1.1.7',
+    'version': '20.0.1.1.8',
     'category': 'Accounting',
     'summary': 'Bank Reconciliation, Match Journal Items, Reconciliation Models, Auto Reconciliation',
     'description': 'Reconcile bank and cash transactions with invoices, bills, payments and write-offs, '
                    'and match open journal items, whatever the way the transactions were created.',
-    'author': 'HEXolution DX, Odoo Mates',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',
     'license': 'LGPL-3',
-    'depends': ['account'],
+    'depends': ['account', 'ghx_currency_rate_update'],
     'data': [
         'security/ir.access.csv',
         'data/ir_cron.xml',

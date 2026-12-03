@@ -182,10 +182,15 @@ class AccountMove(models.Model):
         ]})
 
     def _post(self, soft=True):
+        today = fields.Date.context_today(self)
         for move in self:
             if move._is_asset_board_entry() and move.depreciation_asset_id.state == 'draft':
                 raise UserError(_('Confirm the asset "%s" before posting its depreciation entries.',
                                   move.depreciation_asset_id.name))
+            if (move._is_asset_board_entry() and move.state == 'draft'
+                    and move.depreciation_asset_id.currency_id != move.company_currency_id
+                    and (not soft or move.date <= today)):
+                move.with_context(ghx_require_historical_rate=True)._sync_asset_depreciation_lines()
         posted = super()._post(soft=soft)
         posted.filtered(lambda m: m._is_asset_board_entry()).depreciation_asset_id._close_if_depreciated()
         return posted

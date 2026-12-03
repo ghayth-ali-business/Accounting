@@ -5,7 +5,7 @@
     'summary': 'Odoo 20 Fiscal Year, Year-End Closing, Lock Date in Odoo 20',
     'description': 'Odoo 20 Fiscal Year, Fiscal Year in Odoo 20',
     'sequence': 1,
-    'author': 'HEXolution DX, Odoo Mates, Odoo SA',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',

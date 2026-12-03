@@ -353,18 +353,25 @@ export class OmBankReconciliation extends Component {
     }
 
     async loadTransactions({ append = false } = {}) {
+        const query = {
+            journal_id: this.state.journalId,
+            search: this.state.search,
+            state: this.state.filter,
+            limit: TRANSACTION_PAGE,
+            offset: append ? this.state.transactions.length : 0,
+        };
+        this.transactionListQuery = query;
         const result = await this.orm.call(
             "account.bank.statement.line",
             "om_bank_rec_search_transactions",
             [],
-            {
-                journal_id: this.state.journalId,
-                search: this.state.search,
-                state: this.state.filter,
-                limit: TRANSACTION_PAGE,
-                offset: append ? this.state.transactions.length : 0,
-            }
+            query
         );
+        if (this.transactionListQuery !== query || this.state.mode !== "bank" ||
+            this.state.journalId !== query.journal_id || this.state.search !== query.search ||
+            this.state.filter !== query.state) {
+            return;
+        }
         this.state.transactions = append
             ? [...this.state.transactions, ...result.transactions]
             : result.transactions;

@@ -6,7 +6,7 @@
                'Print Journal Items, Journal Entry Report, Taxes, Tax Summary',
     'description': 'Print any journal entry, invoice or bill as a PDF: its lines with taxes, debit and credit, '
                    'and a tax summary.',
-    'author': 'HEXolution DX, Odoo Mates',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',

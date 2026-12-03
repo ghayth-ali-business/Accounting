@@ -11,7 +11,7 @@ The journal is recognised from the account number in the file, the transactions 
 the file stays attached to the statement. The statements are then reconciled as usual.
     """,
     'sequence': 1,
-    'author': 'HEXolution DX, Odoo Mates',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',

@@ -8,7 +8,7 @@ The Assets dashboard of the Finance section: the gross value, the accumulated de
 the book value of the running assets, and the depreciation posted and to post by month and by category.
     """,
     'sequence': '1',
-    'author': 'HEXolution DX, Odoo Mates',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',

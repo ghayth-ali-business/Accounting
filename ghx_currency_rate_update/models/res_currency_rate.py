@@ -1,4 +1,4 @@
-from odoo import fields, models
+from odoo import api, fields, models
 
 RATE_FIELDS = {'rate', 'company_rate', 'inverse_company_rate'}
 
@@ -8,6 +8,11 @@ class ResCurrencyRate(models.Model):
 
     rate_source = fields.Char(string='Source', readonly=True,
                               help="Where the rate comes from; empty when entered by hand.")
+
+    @api.ondelete(at_uninstall=False)
+    def _invalidate_rates(self):
+        super()._invalidate_rates()
+        self.env['res.currency'].invalidate_model(['rate', 'rate_date', 'rate_string'])
 
     def write(self, vals):
         if RATE_FIELDS & set(vals) and 'rate_source' not in vals:

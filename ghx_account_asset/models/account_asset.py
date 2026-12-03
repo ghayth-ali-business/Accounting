@@ -1006,7 +1006,9 @@ class AccountAssetAsset(models.Model):
         transfer = self.env['account.move']
         if category.account_asset_id != old_account:
             company_currency = self.company_id.currency_id
-            balance = self.currency_id._convert(self.value, company_currency, self.company_id, on_date)
+            balance = self.currency_id.with_context(ghx_require_historical_rate=True)._convert(
+                self.value, company_currency, self.company_id, on_date,
+            )
             line_vals = {
                 'name': _('%s: Depreciation activated', self.name),
                 'partner_id': self.partner_id.id,
@@ -1047,7 +1049,9 @@ class AccountAssetAsset(models.Model):
         self.ensure_one()
         category = self.category_id
         company = self.company_id
-        balance = self.currency_id._convert(amount, company.currency_id, company, increase_date)
+        balance = self.currency_id.with_context(ghx_require_historical_rate=True)._convert(
+            amount, company.currency_id, company, increase_date,
+        )
         name = _('%s: value increase', self.name)
         child = self.create({
             'name': name,
@@ -1148,7 +1152,9 @@ class AccountAssetAsset(models.Model):
         category = self.category_id
 
         def to_company_currency(amount, at_date):
-            return currency.round(self.currency_id._convert(amount, currency, company, at_date))
+            return self.currency_id.with_context(ghx_require_historical_rate=True)._convert(
+                amount, currency, company, at_date,
+            )
 
         if disposed:
             gross_value, accumulated = self._get_disposed_company_amounts(
@@ -1256,7 +1262,9 @@ class AccountAssetAsset(models.Model):
         currency = company.currency_id
 
         def to_company_currency(amount, at_date):
-            return currency.round(self.currency_id._convert(amount, currency, company, at_date))
+            return self.currency_id.with_context(ghx_require_historical_rate=True)._convert(
+                amount, currency, company, at_date,
+            )
 
         return (to_company_currency(value, self.date),
                 to_company_currency(opening, self.date) + to_company_currency(depreciation, disposal_date))

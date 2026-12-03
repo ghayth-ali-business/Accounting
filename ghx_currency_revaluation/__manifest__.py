@@ -1,6 +1,6 @@
 {
     'name': 'HEXolution Currency Revaluation',
-    'version': '20.0.1.0.7',
+    'version': '20.0.1.0.8',
     'category': 'Accounting',
     'summary': 'Revalue the open foreign currency balances at the closing rate, with unrealized gains and losses',
     'description': """
@@ -12,12 +12,12 @@ unrealized loss account, and reversed at the start of the next period: nothing i
 are paid. Required by IAS 21 and by most local rules at the closing of a period.
     """,
     'sequence': '1',
-    'author': 'HEXolution DX, Odoo Mates',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',
     'license': 'LGPL-3',
-    'depends': ['account'],
+    'depends': ['account', 'ghx_currency_rate_update'],
     'data': [
         'security/ir.access.csv',
         'views/res_config_settings_views.xml',

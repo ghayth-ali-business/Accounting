@@ -10,7 +10,7 @@ payables, the receipts and payments due in the next six months, the overdue bala
 the cash forecast items.
     """,
     'sequence': '1',
-    'author': 'HEXolution DX, Odoo Mates',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',

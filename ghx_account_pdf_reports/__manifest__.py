@@ -1,6 +1,6 @@
 {
     'name': 'HEXolution Financial Reports',
-    'version': '20.0.2.2.10',
+    'version': '20.0.2.2.11',
     'category': 'Invoicing Management',
     'description': 'Accounting Reports For Odoo 20, Odoo 20 Financial Reports, Accounting Financial Reports, '
                    'Financial Statements, Accounting PDF Reports, Annual Report, Balance Sheet, Profit and Loss, '
@@ -12,12 +12,12 @@
                'Cash Flow Statement, General Ledger, Trial Balance, Partner Ledger, Aged Receivable and Payable, '
                'Tax Report, Journals Audit, PDF',
     'sequence': 1,
-    'author': 'HEXolution DX, Odoo Mates, Odoo SA',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',
     'license': 'LGPL-3',
-    'depends': ['account'],
+    'depends': ['account', 'ghx_currency_rate_update'],
     'data': [
         'security/ir.access.csv',
         'data/account_account_type.xml',

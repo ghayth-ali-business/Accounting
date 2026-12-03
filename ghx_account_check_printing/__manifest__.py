@@ -9,7 +9,7 @@ size and the position of the date, payee, amount, amount in words and the other 
 optional payment stubs and a test print to calibrate the positions on a real cheque.
     """,
     'sequence': '1',
-    'author': 'HEXolution DX, Odoo Mates',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',

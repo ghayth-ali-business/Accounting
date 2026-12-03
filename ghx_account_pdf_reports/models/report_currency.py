@@ -95,11 +95,11 @@ class ReportCurrency(models.AbstractModel):
         cache = self.env.cr.cache.setdefault('ghx_account_pdf_reports.average_rates', {})
         key = (from_currency.id, to_currency.id, company.id, start, end)
         if key not in cache:
-            # a rate applies from the day after its date: the days the rates change split the period
+            # Each eligible quote starts a new interval on its effective date.
             changes = self.env['res.currency.rate'].sudo().search([
                 ('currency_id', 'in', (from_currency | to_currency).ids), ('company_id', 'in', (False, company.id)),
-                ('name', '>=', start), ('name', '<', end)])
-            boundaries = sorted({start} | {day + timedelta(days=1) for day in changes.mapped('name')})
+                ('name', '>', start), ('name', '<=', end)])
+            boundaries = [start, *sorted(set(changes.mapped('name')))]
             total = 0.0
             for index, first in enumerate(boundaries):
                 last = boundaries[index + 1] - timedelta(days=1) if index + 1 < len(boundaries) else end

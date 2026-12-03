@@ -12,7 +12,6 @@ class TestCurrencyRevaluation(AccountTestInvoicingCommon):
     def setUpClass(cls):
         super().setUpClass()
         cls.company = cls.env.company
-        # in Odoo a rate applies to the days after its date: 1.6 on the 30th is the rate of the 31st
         cls.foreign = cls.setup_other_currency('EUR', rates=[('2026-01-01', 2.0), ('2026-01-30', 1.6)])
         cls.gain_account = cls.env['account.account'].create({
             'name': 'Unrealized Gain', 'code': 'REVGAIN', 'account_type': 'income_other',
@@ -43,7 +42,7 @@ class TestCurrencyRevaluation(AccountTestInvoicingCommon):
         invoice = self._invoice()
         self.assertEqual(self._adjustment_of(invoice, self.receivable), 500.0)
 
-        wizard = self._wizard()
+        wizard = self._wizard(date='2026-01-30')
         self.assertEqual(wizard.line_ids.mapped('amount_currency'), [1000.0])
         self.assertEqual(wizard.line_ids.balance, 500.0)
         self.assertEqual(wizard.line_ids.revalued, 625.0)
@@ -66,7 +65,7 @@ class TestCurrencyRevaluation(AccountTestInvoicingCommon):
 
         reversal = move.reversal_move_ids
         self.assertEqual(reversal.state, 'posted')
-        self.assertEqual(str(reversal.date), '2026-02-01')
+        self.assertEqual(str(reversal.date), '2026-01-31')
         self.assertEqual(self._adjustment_of(reversal, self.receivable), -125.0)
 
     def test_a_bill_worth_more_at_the_closing_rate_is_a_loss(self):
@@ -85,7 +84,7 @@ class TestCurrencyRevaluation(AccountTestInvoicingCommon):
         self.assertEqual(self._adjustment_of(move, self.loss_account), 125.0)
         self.assertFalse(self._adjustment_of(move, self.gain_account))
 
-    def test_paid_invoices_and_the_rate_of_the_date_are_left_out(self):
+    def test_paid_invoices_and_future_transactions_are_left_out(self):
         paid = self._invoice()
         self.env['account.payment.register'].with_context(
             active_model='account.move', active_ids=paid.ids,

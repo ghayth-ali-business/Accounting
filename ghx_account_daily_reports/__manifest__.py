@@ -5,7 +5,7 @@
     'summary': 'Cash Book, Day Book and Bank Book Report For Odoo 20',
     'description': 'Cash Book, Day Book and Bank Book Report For Odoo 20',
     'sequence': '10',
-    'author': 'HEXolution DX, Odoo Mates',
+    'author': 'HEXolution DX',
     'maintainer': 'HEXolution DX',
     'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',
