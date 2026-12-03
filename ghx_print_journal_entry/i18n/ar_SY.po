@@ -117,3 +117,48 @@ msgstr "الضرائب"
 #: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
 msgid "Total"
 msgstr "مجموع"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "<strong>Journal</strong>"
+msgstr "<strong>دفتر اليومية</strong>"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "<strong>Accounting Date</strong>"
+msgstr "<strong>تاريخ القيد</strong>"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "<strong>Invoice Date</strong>"
+msgstr "<strong>تاريخ الفاتورة</strong>"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "<strong>Due Date</strong>"
+msgstr "<strong>تاريخ الاستحقاق</strong>"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "<strong>Partner</strong>"
+msgstr "<strong>الشريك</strong>"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "<strong>Reference</strong>"
+msgstr "<strong>المرجع</strong>"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "<strong>Source Document</strong>"
+msgstr "<strong>المستند المصدر</strong>"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "<strong>Status</strong>"
+msgstr "<strong>الحالة</strong>"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Entry Label"
+msgstr "وصف القيد"

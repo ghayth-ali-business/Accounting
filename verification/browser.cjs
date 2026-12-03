@@ -213,7 +213,7 @@ async function run(browser, runtime, suite) {
     }
 }
 
-(async () => {
+async function main() {
     const [runtime, ...suites] = process.argv.slice(2);
     assert(runtime && suites.length, "Usage: node browser.cjs RUNTIME SUITE...");
     const browser = await chromium.launch({ channel: "chrome" });
@@ -222,7 +222,13 @@ async function run(browser, runtime, suite) {
     } finally {
         await browser.close();
     }
-})().catch((error) => {
-    console.error(error);
-    process.exitCode = 1;
-});
+}
+
+if (require.main === module) {
+    main().catch((error) => {
+        console.error(error);
+        process.exitCode = 1;
+    });
+}
+
+module.exports = { login, report };

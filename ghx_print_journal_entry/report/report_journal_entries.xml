@@ -57,7 +57,7 @@
                                 <tr>
                                     <th class="text-start">Account</th>
                                     <th class="text-start">Partner</th>
-                                    <th class="text-start">Label</th>
+                                    <th class="text-start">Entry Label</th>
                                     <th t-if="show_analytic" class="text-start">Analytic Distribution</th>
                                     <th t-if="show_taxes" class="text-start">Taxes</th>
                                     <th t-if="show_currency" class="text-end">Amount in Currency</th>

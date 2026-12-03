@@ -670,7 +670,7 @@ msgstr "نص مائل (أصغر)"
 #: model_terms:ir.ui.view,arch_db:ghx_account_pdf_reports.report_general_ledger
 #: model_terms:ir.ui.view,arch_db:ghx_account_pdf_reports.report_partnerledger
 msgid "JRNL"
-msgstr ""
+msgstr "دفتر اليومية"
 
 #. module: ghx_account_pdf_reports
 #: model_terms:ir.ui.view,arch_db:ghx_account_pdf_reports.report_journal

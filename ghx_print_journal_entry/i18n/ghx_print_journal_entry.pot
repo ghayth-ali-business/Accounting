@@ -116,3 +116,48 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
 msgid "Total"
 msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "<strong>Journal</strong>"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "<strong>Accounting Date</strong>"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "<strong>Invoice Date</strong>"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "<strong>Due Date</strong>"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "<strong>Partner</strong>"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "<strong>Reference</strong>"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "<strong>Source Document</strong>"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "<strong>Status</strong>"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Entry Label"
+msgstr ""

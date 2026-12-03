@@ -310,6 +310,7 @@ export class OmBankReconciliation extends Component {
         return (
             !this.state.busy &&
             this.transaction &&
+            this.transaction.id === this.state.selectedId &&
             !this.isReconciled &&
             (this.state.proposal.matches.length || this.state.proposal.writeoffs.length)
         );
@@ -378,22 +379,33 @@ export class OmBankReconciliation extends Component {
             } else {
                 this.state.selectedId = false;
                 this.state.data = null;
+                this.transactionLoad = null;
             }
         }
     }
 
     async selectTransaction(id, { force = false } = {}) {
-        if (!force && id === this.state.selectedId && this.state.data?.transaction.id === id) {
+        // Auto-advance and a user click can select the same row before its data arrives.
+        if (!force && id === this.state.selectedId &&
+            (this.transactionLoad?.id === id || this.transaction?.id === id)) {
             return;
         }
         this.state.selectedId = id;
-        const data = await this.orm.call("account.bank.statement.line", "om_bank_rec_get_data", [[id]]);
-        if (this.state.selectedId !== id) {
-            return;
-        }
-        this.applyData(data);
-        if (!this.isReconciled) {
-            await Promise.all([this.refreshPreview(), this.loadCandidates()]);
+        const load = { id };
+        this.transactionLoad = load;
+        try {
+            const data = await this.orm.call("account.bank.statement.line", "om_bank_rec_get_data", [[id]]);
+            if (this.transactionLoad !== load || this.state.selectedId !== id) {
+                return;
+            }
+            this.applyData(data);
+            if (!this.isReconciled) {
+                await Promise.all([this.refreshPreview(), this.loadCandidates()]);
+            }
+        } finally {
+            if (this.transactionLoad === load) {
+                this.transactionLoad = null;
+            }
         }
     }
 

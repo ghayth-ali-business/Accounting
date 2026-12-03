@@ -89,7 +89,9 @@
                                     <td groups="base.group_multi_currency"/>
                                 </tr>
                                 <tr t-foreach="account['move_lines']" t-as="line">
-                                    <td class="o_om_date"><span t-out="line['ldate']"/></td>
+                                    <td class="o_om_date">
+                                        <span t-if="line['ldate']" t-out="line['ldate']" t-options="{'widget': 'date'}"/>
+                                    </td>
                                     <td><span t-out="line['lcode']"/></td>
                                     <td><span t-out="line['partner_name']"/></td>
                                     <td><span t-if="line['lref']" t-out="line['lref']"/></td>
