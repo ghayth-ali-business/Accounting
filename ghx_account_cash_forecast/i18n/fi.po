@@ -1,0 +1,482 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.module.module,description:base.module_om_account_cash_forecast
+msgid ""
+"\n"
+"Cash forecast: starting from the bank and cash balance of today, the receipts and payments expected by week or\n"
+"by month from the due dates of the open customer invoices and vendor bills, the payments not yet in the bank,\n"
+"the recurring payments and the expected items entered by hand (salaries, rent, loans, taxes...).\n"
+msgstr ""
+"\n"
+"Kassaennuste: tämän päivän pankki- ja käteissaldosta alkaen viikoittain tai\n"
+"kuukausittain odotetut vastaanotot ja maksut avoimien asiakaslaskujen ja toimittajan laskujen eräpäivien, pankkiin vielä saapumattomien maksujen,\n"
+"toistuvien maksujen ja käsin syötettyjen odotettujen erien (palkat, vuokra, lainat, verot...) perusteella.\n"
+
+#. module: ghx_account_cash_forecast
+#: model_terms:ir.ui.view,arch_db:ghx_account_cash_forecast.report_cash_forecast
+msgid ", by"
+msgstr ", ryhmittely:"
+
+#. module: ghx_account_cash_forecast
+#: model_terms:ir.ui.view,arch_db:ghx_account_cash_forecast.report_cash_forecast
+msgid "<strong>Currency:</strong>"
+msgstr "<strong>Valuutta:</strong>"
+
+#. module: ghx_account_cash_forecast
+#: model_terms:ir.ui.view,arch_db:ghx_account_cash_forecast.report_cash_forecast
+msgid "<strong>From:</strong>"
+msgstr "<strong>Alkaen:</strong>"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_item__active
+msgid "Active"
+msgstr "Aktiivinen"
+
+#. module: ghx_account_cash_forecast
+#: model_terms:ir.actions.act_window,help:ghx_account_cash_forecast.action_cash_forecast_item
+msgid "Add the receipts and payments the invoices do not show"
+msgstr "Lisää vastaanotot ja maksut, jotka eivät näy laskuissa"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_item__amount
+msgid "Amount"
+msgstr "Määrä"
+
+#. module: ghx_account_cash_forecast
+#: model_terms:ir.ui.view,arch_db:ghx_account_cash_forecast.view_cash_forecast_item_search
+msgid "Archived"
+msgstr "Arkistoitu"
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/report/report_cash_forecast.py:0
+msgid "Bank payments already recorded"
+msgstr "Jo kirjatut pankkimaksut"
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/report/report_cash_forecast.py:0
+msgid "Bank receipts already recorded"
+msgstr "Jo kirjatut pankkivastaanotot"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_report__period_type
+msgid "By"
+msgstr "Tekijä"
+
+#. module: ghx_account_cash_forecast
+#: model_terms:ir.ui.view,arch_db:ghx_account_cash_forecast.view_cash_forecast_report_form
+msgid "Cancel"
+msgstr "Peruuta"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.actions.act_window,name:ghx_account_cash_forecast.action_cash_forecast_report
+#: model:ir.actions.report,name:ghx_account_cash_forecast.action_report_cash_forecast
+#: model:ir.model,name:ghx_account_cash_forecast.model_account_cash_forecast_report
+#: model:ir.ui.menu,name:ghx_account_cash_forecast.menu_cash_forecast_report
+#: model_terms:ir.ui.view,arch_db:ghx_account_cash_forecast.report_cash_forecast
+#: model_terms:ir.ui.view,arch_db:ghx_account_cash_forecast.view_cash_forecast_report_form
+msgid "Cash Forecast"
+msgstr "Kassaennuste"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model,name:ghx_account_cash_forecast.model_account_cash_forecast_item
+msgid "Cash Forecast Item"
+msgstr "Kassaennusteen erä"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.actions.act_window,name:ghx_account_cash_forecast.action_cash_forecast_item
+#: model:ir.ui.menu,name:ghx_account_cash_forecast.menu_cash_forecast_item
+msgid "Cash Forecast Items"
+msgstr "Kassaennusteen erät"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model,name:ghx_account_cash_forecast.model_report_om_account_cash_forecast_report_cash_forecast
+msgid "Cash Forecast Report"
+msgstr "Kassaennusteraportti"
+
+#. module: ghx_account_cash_forecast
+#: model_terms:ir.ui.view,arch_db:ghx_account_cash_forecast.report_cash_forecast
+msgid "Closing balance"
+msgstr "Loppusaldo"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_item__company_id
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_report__company_id
+msgid "Company"
+msgstr "Yritys"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,help:ghx_account_cash_forecast.field_account_cash_forecast_item__currency_id
+msgid ""
+"Converted to the currency of the company at the rate of the day of the "
+"forecast."
+msgstr "Muunnettu yrityksen valuuttaan ennustepäivän kurssilla."
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_item__create_uid
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_report__create_uid
+msgid "Created by"
+msgstr "Luonut"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_item__create_date
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_report__create_date
+msgid "Created on"
+msgstr "Luotu"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_item__currency_id
+msgid "Currency"
+msgstr "Valuutta"
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/report/report_cash_forecast.py:0
+msgid "Customer invoices"
+msgstr "Asiakaslaskut"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_item__name
+msgid "Description"
+msgstr "Kuvaus"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_report__display_partners
+msgid "Detail by Partner"
+msgstr "Kumppanikohtainen erittely"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_item__display_name
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_report__display_name
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_report_om_account_cash_forecast_report_cash_forecast__display_name
+msgid "Display Name"
+msgstr "Näyttönimi"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields.selection,name:ghx_account_cash_forecast.selection__account_cash_forecast_item__recurrence__monthly
+msgid "Every Month"
+msgstr "Joka kuukausi"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields.selection,name:ghx_account_cash_forecast.selection__account_cash_forecast_item__recurrence__quarterly
+msgid "Every Quarter"
+msgstr "Joka vuosineljännes"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields.selection,name:ghx_account_cash_forecast.selection__account_cash_forecast_item__recurrence__weekly
+msgid "Every Week"
+msgstr "Joka viikko"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields.selection,name:ghx_account_cash_forecast.selection__account_cash_forecast_item__recurrence__yearly
+msgid "Every Year"
+msgstr "Joka vuosi"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_report__excel_report_available
+msgid "Excel Report Available"
+msgstr "Excel-raportti saatavilla"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_item__date
+msgid "Expected On"
+msgstr "Odotetaan"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields.selection,name:ghx_account_cash_forecast.selection__account_cash_forecast_report__overdue__include
+msgid "Expected now, in an Overdue column"
+msgstr "Odotetaan nyt, Erääntynyt-sarakkeessa"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.module.module,summary:base.module_om_account_cash_forecast
+msgid ""
+"Forecast the cash balance by week or month from the invoices, bills and "
+"expected payments"
+msgstr ""
+"Ennusta kassasaldo viikoittain tai kuukausittain laskujen, toimittajan "
+"laskujen ja odotettujen maksujen perusteella"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_report__date_from
+msgid "From"
+msgstr "Alkaa"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_item__id
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_report__id
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_report_om_account_cash_forecast_report_cash_forecast__id
+msgid "ID"
+msgstr "Tunnus"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_report__include_drafts
+msgid "Include Draft Invoices and Bills"
+msgstr "Sisällytä laskuluonnokset ja toimittajan laskuluonnokset"
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/wizard/cash_forecast_report.py:0
+msgid ""
+"Install the Accounting Excel Reports module to export the forecast to Excel."
+msgstr ""
+"Asenna Kirjanpidon Excel-raportit -moduuli viedäksesi ennusteen Exceliin."
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_item__write_uid
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_report__write_uid
+msgid "Last Updated by"
+msgstr "Viimeksi päivittänyt"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_item__write_date
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_report__write_date
+msgid "Last Updated on"
+msgstr "Viimeksi päivitetty"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,help:ghx_account_cash_forecast.field_account_cash_forecast_item__date_end
+msgid "Leave empty to repeat without end."
+msgstr "Jätä tyhjäksi toistaaksesi loputtomasti."
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields.selection,name:ghx_account_cash_forecast.selection__account_cash_forecast_report__overdue__exclude
+msgid "Left out"
+msgstr "Jätetty pois"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields.selection,name:ghx_account_cash_forecast.selection__account_cash_forecast_report__period_type__month
+msgid "Months"
+msgstr "Kuukaudet"
+
+#. module: ghx_account_cash_forecast
+#: model_terms:ir.ui.view,arch_db:ghx_account_cash_forecast.report_cash_forecast
+msgid "Net cash flow"
+msgstr "Nettorahavirta"
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/report/report_cash_forecast.py:0
+msgid "No partner"
+msgstr "Ei kumppania"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_item__note
+msgid "Note"
+msgstr "Merkintä"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_report__period_count
+msgid "Number of Periods"
+msgstr "Kausien lukumäärä"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.module.module,shortdesc:base.module_om_account_cash_forecast
+msgid "Odoo 20 Cash Forecast"
+msgstr "Odoo 20 kassaennuste"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields.selection,name:ghx_account_cash_forecast.selection__account_cash_forecast_item__recurrence__none
+msgid "Once"
+msgstr "Kerran"
+
+#. module: ghx_account_cash_forecast
+#: model_terms:ir.ui.view,arch_db:ghx_account_cash_forecast.report_cash_forecast
+msgid "Opening balance"
+msgstr "Alkusaldo"
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/report/report_cash_forecast.py:0
+msgid "Other expected payments"
+msgstr "Muut odotetut maksut"
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/report/report_cash_forecast.py:0
+msgid "Other expected receipts"
+msgstr "Muut odotetut vastaanotot"
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/report/report_cash_forecast.py:0
+msgid "Overdue"
+msgstr "Erääntynyt"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_report__overdue
+msgid "Overdue Invoices and Bills"
+msgstr "Erääntyneet laskut ja toimittajan laskut"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_item__partner_id
+msgid "Partner"
+msgstr "Kumppani"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields.selection,name:ghx_account_cash_forecast.selection__account_cash_forecast_item__direction__out
+msgid "Payment"
+msgstr "Maksu"
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/report/report_cash_forecast.py:0
+#: model_terms:ir.ui.view,arch_db:ghx_account_cash_forecast.view_cash_forecast_item_search
+msgid "Payments"
+msgstr "Maksut"
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/report/report_cash_forecast.py:0
+msgid "Payments not yet out of the bank"
+msgstr "Pankista vielä lähtemättömät maksut"
+
+#. module: ghx_account_cash_forecast
+#: model_terms:ir.ui.view,arch_db:ghx_account_cash_forecast.view_cash_forecast_report_form
+msgid "Print"
+msgstr "Tulosta"
+
+#. module: ghx_account_cash_forecast
+#: model_terms:ir.ui.view,arch_db:ghx_account_cash_forecast.view_cash_forecast_report_form
+msgid "Print Excel"
+msgstr "Tulosta Excel"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields.selection,name:ghx_account_cash_forecast.selection__account_cash_forecast_item__direction__in
+msgid "Receipt"
+msgstr "Kuitti"
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/report/report_cash_forecast.py:0
+#: model_terms:ir.ui.view,arch_db:ghx_account_cash_forecast.view_cash_forecast_item_search
+msgid "Receipts"
+msgstr "Kuitit"
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/report/report_cash_forecast.py:0
+msgid "Receipts not yet in the bank"
+msgstr "Pankkiin vielä saapumattomat vastaanotot"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_item__recurrence
+msgid "Recurrence"
+msgstr "Toistuvuus"
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/report/report_cash_forecast.py:0
+msgid "Recurring payments"
+msgstr "Toistuvat maksut"
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/report/report_cash_forecast.py:0
+msgid "Recurring receipts"
+msgstr "Toistuvat vastaanotot"
+
+#. module: ghx_account_cash_forecast
+#: model_terms:ir.actions.act_window,help:ghx_account_cash_forecast.action_cash_forecast_item
+msgid ""
+"Salaries, rent, loan repayments, taxes... once or every month: they are part"
+" of the cash forecast."
+msgstr ""
+"Palkat, vuokra, lainanlyhennykset, verot... kerran tai joka kuukausi: ne "
+"ovat osa kassaennustetta."
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/models/cash_forecast_item.py:0
+msgid "The amount of the expected item \"%s\" must be positive."
+msgstr "Odotetun erän \"%s\" summan on oltava positiivinen."
+
+#. module: ghx_account_cash_forecast
+#: model_terms:ir.ui.view,arch_db:ghx_account_cash_forecast.report_cash_forecast
+msgid ""
+"The balance is the one of the Bank and Cash accounts. The invoices and bills are expected\n"
+"                            on their due date; the payments registered but not reconciled with the bank yet are\n"
+"                            expected on their date."
+msgstr ""
+"Saldo on pankki- ja käteistilien saldo. Laskut ja toimittajan laskut odotetaan\n"
+"                            niiden eräpäivänä; kirjatut mutta pankin kanssa vielä täsmäyttämättömät maksut\n"
+"                            odotetaan niiden päivämääränä."
+
+#. module: ghx_account_cash_forecast
+#: model_terms:ir.ui.view,arch_db:ghx_account_cash_forecast.report_cash_forecast
+msgid "The cash balance is expected to go negative."
+msgstr "Kassasaldon odotetaan muuttuvan negatiiviseksi."
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,help:ghx_account_cash_forecast.field_account_cash_forecast_report__include_drafts
+msgid ""
+"The draft invoices and bills are expected on their due date like the posted "
+"ones."
+msgstr ""
+"Laskuluonnokset ja toimittajan laskuluonnokset odotetaan eräpäivänään kuten "
+"kirjatutkin."
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/models/cash_forecast_item.py:0
+msgid "The expected item \"%s\" ends before it starts."
+msgstr "Odotettu erä \"%s\" päättyy ennen kuin se alkaa."
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/wizard/cash_forecast_report.py:0
+msgid "The forecast covers between 1 and 60 periods."
+msgstr "Ennuste kattaa 1–60 kautta."
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,help:ghx_account_cash_forecast.field_account_cash_forecast_report__overdue
+msgid ""
+"The invoices and bills already due: expected at once, or left out of the "
+"forecast."
+msgstr ""
+"Jo erääntyneet laskut ja toimittajan laskut: odotetaan heti tai jätetään "
+"pois ennusteesta."
+
+#. module: ghx_account_cash_forecast
+#: model_terms:ir.ui.view,arch_db:ghx_account_cash_forecast.report_cash_forecast
+msgid "Total"
+msgstr "Yhteensä"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_item__direction
+msgid "Type"
+msgstr "Tyyppi"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields,field_description:ghx_account_cash_forecast.field_account_cash_forecast_item__date_end
+msgid "Until"
+msgstr "Asti"
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/report/report_cash_forecast.py:0
+msgid "Vendor bills"
+msgstr "Toimittajan laskut"
+
+#. module: ghx_account_cash_forecast
+#. odoo-python
+#: code:addons/ghx_account_cash_forecast/wizard/cash_forecast_report.py:0
+msgid "Week of %s"
+msgstr "Viikko %s"
+
+#. module: ghx_account_cash_forecast
+#: model:ir.model.fields.selection,name:ghx_account_cash_forecast.selection__account_cash_forecast_report__period_type__week
+msgid "Weeks"
+msgstr "Viikot"

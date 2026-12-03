@@ -1,55 +1,56 @@
-# -*- coding: utf-8 -*-
-
 {
-    'name': 'Accounting PDF Reports',
-    'version': '17.0.1.3',
+    'name': 'HEXolution Financial Reports',
+    'version': '20.0.2.2.9',
     'category': 'Invoicing Management',
-    'description': 'Accounting PDF Reports provides PDF-based accounting report options for Odoo 17 Community.',
-    'summary': 'Advanced PDF accounting reports for Odoo 17 Community.',
-    'sequence': '1',
-    'author': 'HEXolution DX',
-    'license': 'LGPL-3',
-    'company': 'HEXolution DX',
+    'description': 'Accounting Reports For Odoo 20, Odoo 20 Financial Reports, Accounting Financial Reports, '
+                   'Financial Statements, Accounting PDF Reports, Annual Report, Balance Sheet, Profit and Loss, '
+                   'P&L, Income Statement, Cash Flow Statement, General Ledger, Trial Balance, Partner Ledger, '
+                   'Customer Statement, Vendor Statement, Aged Partner Balance, Aged Receivable, Aged Payable, '
+                   'Ageing Report, Tax Report, VAT Report, GST Report, Tax Return, Tax Closing, Journals Audit, '
+                   'Journal Entries Report, Ledger Report, Audit Report, Odoo Community Accounting Reports',
+    'summary': 'Accounting Financial Reports for Odoo 20 Community: Annual Report, Balance Sheet, Profit and Loss, '
+               'Cash Flow Statement, General Ledger, Trial Balance, Partner Ledger, Aged Receivable and Payable, '
+               'Tax Report, Journals Audit, PDF',
+    'sequence': 1,
+    'author': 'HEXolution DX, Odoo Mates, Odoo SA',
     'maintainer': 'HEXolution DX',
-    'support': 'support@hex-solution.com',
-    'contributors': [
-        'Ghayth Ali <ghayth.ali@hex-solution.com>',
-        'Moustafe Ali <moustafa.ali.engineer@gmail.com>',
-        'Saleh Ali <saleh.ali.engineer@gmail.com>',
-    ],
     'website': 'https://hex-solution.com/',
+    'support': 'support@hex-solution.com',
+    'license': 'LGPL-3',
     'depends': ['account'],
-    'live_test_url': 'https://hex-solution.com/',
-    'price': 0.0,
-    'currency': 'USD',
     'data': [
-        'security/ir.model.access.csv',
+        'security/ir.access.csv',
         'data/account_account_type.xml',
         'views/menu.xml',
         'views/ledger_menu.xml',
         'views/financial_report.xml',
         'views/settings.xml',
+        'views/account_account_views.xml',
         'wizard/account_report_common_view.xml',
+        'wizard/account_financial_report_menu.xml',
         'wizard/partner_ledger.xml',
         'wizard/general_ledger.xml',
         'wizard/trial_balance.xml',
         'wizard/balance_sheet.xml',
         'wizard/profit_and_loss.xml',
         'wizard/tax_report.xml',
+        'wizard/tax_closing.xml',
         'wizard/aged_partner.xml',
         'wizard/journal_audit.xml',
+        'wizard/cash_flow.xml',
+        'wizard/annual_report.xml',
+        'report/report_style.xml',
         'report/report.xml',
         'report/report_partner_ledger.xml',
         'report/report_general_ledger.xml',
         'report/report_trial_balance.xml',
         'report/report_financial.xml',
+        'report/report_annual.xml',
         'report/report_tax.xml',
+        'report/report_tax_grid.xml',
         'report/report_aged_partner.xml',
         'report/report_journal_audit.xml',
-        'report/report_journal_entries.xml',
+        'report/report_cash_flow.xml',
     ],
     'pre_init_hook': '_pre_init_clean_m2m_models',
-    'images': [],
 }
-
-# todo nys settings page

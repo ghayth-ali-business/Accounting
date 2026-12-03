@@ -1,0 +1,119 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Account"
+msgstr "Счёт"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Accounting Date"
+msgstr "Дата учёта"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Amount"
+msgstr "Сумма"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Amount in Currency"
+msgstr "Сумма в валюте"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Analytic Distribution"
+msgstr "Аналитическое распределение"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Base"
+msgstr "База"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Credit"
+msgstr "Кредит"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Debit"
+msgstr "Дебет"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Due Date"
+msgstr "Дата оплаты"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Invoice Date"
+msgstr "Дата счёта-фактуры"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Journal"
+msgstr "Журнал"
+
+#. module: ghx_print_journal_entry
+#: model:ir.actions.report,name:ghx_print_journal_entry.action_report_journal_entries
+msgid "Journal Entries"
+msgstr "Записи в журнале"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Label"
+msgstr "Метка"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Notes"
+msgstr "Заметки"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Partner"
+msgstr "Партнёр"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Reference"
+msgstr "Ссылка"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Source Document"
+msgstr "Исходный документ"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Status"
+msgstr "Статус"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Tax"
+msgstr "Налог"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Tax Summary"
+msgstr "Сводка по налогам"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Taxes"
+msgstr "Налоги"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Total"
+msgstr "Всего"

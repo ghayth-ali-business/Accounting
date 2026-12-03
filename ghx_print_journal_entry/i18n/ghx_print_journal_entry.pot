@@ -1,0 +1,118 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Account"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Accounting Date"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Amount"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Amount in Currency"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Analytic Distribution"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Base"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Credit"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Debit"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Due Date"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Invoice Date"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Journal"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model:ir.actions.report,name:ghx_print_journal_entry.action_report_journal_entries
+msgid "Journal Entries"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Label"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Notes"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Partner"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Reference"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Source Document"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Status"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Tax"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Tax Summary"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Taxes"
+msgstr ""
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Total"
+msgstr ""

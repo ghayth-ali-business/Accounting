@@ -1,0 +1,119 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Account"
+msgstr "حساب"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Accounting Date"
+msgstr "تاريخ المحاسبة"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Amount"
+msgstr "مبلغ"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Amount in Currency"
+msgstr "المبلغ بالعملة"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Analytic Distribution"
+msgstr "التوزيع التحليلي"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Base"
+msgstr "قاعدة"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Credit"
+msgstr "الدائن"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Debit"
+msgstr "مدين"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Due Date"
+msgstr "تاريخ الاستحقاق"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Invoice Date"
+msgstr "تاريخ الفاتورة"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Journal"
+msgstr "دفتر اليومية"
+
+#. module: ghx_print_journal_entry
+#: model:ir.actions.report,name:ghx_print_journal_entry.action_report_journal_entries
+msgid "Journal Entries"
+msgstr "قيود اليومية"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Label"
+msgstr "بطاقة عنوان"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Notes"
+msgstr "الملاحظات"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Partner"
+msgstr "شريك"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Reference"
+msgstr "الرقم المرجعي"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Source Document"
+msgstr "المستند المصدر"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Status"
+msgstr "الحالة"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Tax"
+msgstr "ضريبة"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Tax Summary"
+msgstr "ملخص الضرائب"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Taxes"
+msgstr "الضرائب"
+
+#. module: ghx_print_journal_entry
+#: model_terms:ir.ui.view,arch_db:ghx_print_journal_entry.report_journal_entries
+msgid "Total"
+msgstr "مجموع"

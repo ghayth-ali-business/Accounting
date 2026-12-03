@@ -7,27 +7,11 @@
         <field name="inherit_id" ref="account.res_config_settings_view_form"/>
         <field name="arch" type="xml">
             <app name="account" position="inside">
-                <h2>Enhanced Financial Reports</h2>
-                <div>
-                    <div class="row mt16 o_settings_container" name="report_setting_container">
-                        <div class="col-6 col-lg-6 o_setting_box" id="enhanced_reports">
-                            <div>
-                                Preview financial reports without downloading
-                            </div>
-                            <div class="content-group">
-                                For support and implementation assistance, contact HEXolution DX.
-                            </div>
-                        </div>
-                        <div class="col-6 col-lg-6 o_setting_box" id="excel_reports">
-                            <div>
-                                Financial Reports in Excel
-                            </div>
-                            <div class="content-group">
-                                For support and implementation assistance, contact HEXolution DX.
-                            </div>
-                        </div>
-                    </div>
-                </div>
+                <block title="HEXolution Financial Reports" id="ghx_financial_reports">
+                    <setting string="Financial Reports" help="Open the Accounting reporting menu to run a financial report.">
+                        <a href="mailto:support@hex-solution.com">HEXolution DX support</a>
+                    </setting>
+                </block>
             </app>
         </field>
     </record>

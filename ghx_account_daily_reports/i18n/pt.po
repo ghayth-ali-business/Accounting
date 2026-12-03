@@ -1,0 +1,395 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_daybook
+msgid "<strong>Journals:</strong>"
+msgstr "<strong>Diários:</strong>"
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_daybook
+msgid "<strong>Period:</strong>"
+msgstr "<strong>Período:</strong>"
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+msgid "<strong>Sorted By:</strong>"
+msgstr "<strong>Ordenado por:</strong>"
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_daybook
+msgid "<strong>Target Moves:</strong>"
+msgstr "<strong>Movimentos considerados:</strong>"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_bankbook_report__account_ids
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_cashbook_report__account_ids
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_daybook_report__account_ids
+msgid "Accounts"
+msgstr "Contas"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields.selection,name:ghx_account_daily_reports.selection__account_bankbook_report__display_account__all
+#: model:ir.model.fields.selection,name:ghx_account_daily_reports.selection__account_cashbook_report__display_account__all
+msgid "All"
+msgstr "Tudo"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields.selection,name:ghx_account_daily_reports.selection__account_bankbook_report__target_move__all
+#: model:ir.model.fields.selection,name:ghx_account_daily_reports.selection__account_cashbook_report__target_move__all
+#: model:ir.model.fields.selection,name:ghx_account_daily_reports.selection__account_daybook_report__target_move__all
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_daybook
+msgid "All Entries"
+msgstr "Todos os lançamentos"
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_daybook
+msgid "Balance"
+msgstr "Saldo"
+
+#. module: ghx_account_daily_reports
+#: model:ir.actions.act_window,name:ghx_account_daily_reports.action_account_bankbook_menu
+#: model:ir.actions.report,name:ghx_account_daily_reports.action_report_bank_book
+#: model:ir.model,name:ghx_account_daily_reports.model_report_om_account_daily_reports_report_bankbook
+#: model:ir.ui.menu,name:ghx_account_daily_reports.menu_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+msgid "Bank Book"
+msgstr "Livro de banco"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model,name:ghx_account_daily_reports.model_account_bankbook_report
+msgid "Bank Book Report"
+msgstr "Relatório do livro de banco"
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.account_report_bankbook_view
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.account_report_cashbook_view
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.account_report_daybook_view
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: ghx_account_daily_reports
+#: model:ir.actions.act_window,name:ghx_account_daily_reports.action_account_cashbook_menu
+#: model:ir.actions.report,name:ghx_account_daily_reports.action_report_cash_book
+#: model:ir.model,name:ghx_account_daily_reports.model_report_om_account_daily_reports_report_cashbook
+#: model:ir.ui.menu,name:ghx_account_daily_reports.menu_cashbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+msgid "Cash Book"
+msgstr "Livro-caixa"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model,name:ghx_account_daily_reports.model_account_cashbook_report
+msgid "Cash Book Report"
+msgstr "Relatório do livro-caixa"
+
+#. module: ghx_account_daily_reports
+#: model:ir.module.module,description:base.module_om_account_daily_reports
+#: model:ir.module.module,summary:base.module_om_account_daily_reports
+msgid "Cash Book, Day Book and Bank Book Report For Odoo 20"
+msgstr "Relatório de livro-caixa, livro diário e livro de banco para Odoo 20"
+
+#. module: ghx_account_daily_reports
+#: model:ir.module.module,shortdesc:base.module_om_account_daily_reports
+msgid "Cash Book, Day Book, Bank Book Financial Reports"
+msgstr "Relatórios financeiros de livro-caixa, livro diário e livro de banco"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_bankbook_report__create_uid
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_cashbook_report__create_uid
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_daybook_report__create_uid
+msgid "Created by"
+msgstr "Criado por"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_bankbook_report__create_date
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_cashbook_report__create_date
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_daybook_report__create_date
+msgid "Created on"
+msgstr "Criado em"
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_daybook
+msgid "Credit"
+msgstr "Crédito"
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_daybook
+msgid "Currency"
+msgstr "Moeda"
+
+#. module: ghx_account_daily_reports
+#: model:ir.ui.menu,name:ghx_account_daily_reports.menu_finance_daily_reports
+msgid "Daily Reports"
+msgstr "Relatórios diários"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields.selection,name:ghx_account_daily_reports.selection__account_bankbook_report__sortby__sort_date
+#: model:ir.model.fields.selection,name:ghx_account_daily_reports.selection__account_cashbook_report__sortby__sort_date
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_daybook
+msgid "Date"
+msgstr "Data"
+
+#. module: ghx_account_daily_reports
+#: model:ir.actions.act_window,name:ghx_account_daily_reports.action_account_daybook_menu
+#: model:ir.actions.report,name:ghx_account_daily_reports.action_report_day_book
+#: model:ir.model,name:ghx_account_daily_reports.model_report_om_account_daily_reports_report_daybook
+#: model:ir.ui.menu,name:ghx_account_daily_reports.menu_daybook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_daybook
+msgid "Day Book"
+msgstr "Livro diário"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model,name:ghx_account_daily_reports.model_account_daybook_report
+msgid "Day Book Report"
+msgstr "Relatório do livro diário"
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_daybook
+msgid "Debit"
+msgstr "Débito"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_bankbook_report__display_account
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_cashbook_report__display_account
+msgid "Display Accounts"
+msgstr "Mostrar contas"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_bankbook_report__display_name
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_cashbook_report__display_name
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_daybook_report__display_name
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_report_om_account_daily_reports_report_bankbook__display_name
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_report_om_account_daily_reports_report_cashbook__display_name
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_report_om_account_daily_reports_report_daybook__display_name
+msgid "Display Name"
+msgstr "Nome"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_bankbook_report__date_to
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_cashbook_report__date_to
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_daybook_report__date_to
+msgid "End Date"
+msgstr "Data Final"
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_daybook
+msgid "Entry Label"
+msgstr "Rótulo do lançamento"
+
+#. module: ghx_account_daily_reports
+#. odoo-python
+#: code:addons/ghx_account_daily_reports/report/report_bankbook.py:0
+#: code:addons/ghx_account_daily_reports/report/report_cashbook.py:0
+#: code:addons/ghx_account_daily_reports/report/report_daybook.py:0
+msgid "Form content is missing, this report cannot be printed."
+msgstr ""
+"O conteúdo do formulário está em falta, este relatório não pode ser "
+"impresso."
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_daybook
+msgid "From"
+msgstr "De"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_bankbook_report__id
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_cashbook_report__id
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_daybook_report__id
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_report_om_account_daily_reports_report_bankbook__id
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_report_om_account_daily_reports_report_cashbook__id
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_report_om_account_daily_reports_report_daybook__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields,help:ghx_account_daily_reports.field_account_bankbook_report__initial_balance
+#: model:ir.model.fields,help:ghx_account_daily_reports.field_account_cashbook_report__initial_balance
+msgid ""
+"If you selected date, this field allow you to add a row to display the "
+"amount of debit/credit/balance that precedes the filter you've set."
+msgstr ""
+"Se selecionou uma data, este campo permite adicionar uma linha para mostrar "
+"o valor de débito/crédito/saldo que antecede o filtro definido."
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_bankbook_report__initial_balance
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_cashbook_report__initial_balance
+msgid "Include Initial Balances"
+msgstr "Incluir saldos iniciais"
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_daybook
+msgid "JRNL"
+msgstr "DIÁR"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields.selection,name:ghx_account_daily_reports.selection__account_bankbook_report__sortby__sort_journal_partner
+#: model:ir.model.fields.selection,name:ghx_account_daily_reports.selection__account_cashbook_report__sortby__sort_journal_partner
+msgid "Journal & Partner"
+msgstr "Diário e parceiro"
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+msgid "Journal and Partner"
+msgstr "Diário e parceiro"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_bankbook_report__journal_ids
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_cashbook_report__journal_ids
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_daybook_report__journal_ids
+msgid "Journals"
+msgstr "Diários"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_bankbook_report__write_uid
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_cashbook_report__write_uid
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_daybook_report__write_uid
+msgid "Last Updated by"
+msgstr "Última Atualização por"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_bankbook_report__write_date
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_cashbook_report__write_date
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_daybook_report__write_date
+msgid "Last Updated on"
+msgstr "Última Atualização em"
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_daybook
+msgid "Move"
+msgstr "Movimento"
+
+#. module: ghx_account_daily_reports
+#. odoo-python
+#: code:addons/ghx_account_daily_reports/report/report_bankbook.py:0
+msgid ""
+"No bank account found: select the accounts to print or configure the payment"
+" accounts of your bank journals."
+msgstr ""
+"Nenhuma conta bancária encontrada: selecione as contas a imprimir ou "
+"configure as contas de pagamento dos seus diários de banco."
+
+#. module: ghx_account_daily_reports
+#. odoo-python
+#: code:addons/ghx_account_daily_reports/report/report_cashbook.py:0
+msgid ""
+"No cash account found: select the accounts to print or configure the payment"
+" accounts of your cash journals."
+msgstr ""
+"Nenhuma conta de caixa encontrada: selecione as contas a imprimir ou "
+"configure as contas de pagamento dos seus diários de caixa."
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_daybook
+msgid "Partner"
+msgstr "Parceiro"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields.selection,name:ghx_account_daily_reports.selection__account_bankbook_report__target_move__posted
+#: model:ir.model.fields.selection,name:ghx_account_daily_reports.selection__account_cashbook_report__target_move__posted
+#: model:ir.model.fields.selection,name:ghx_account_daily_reports.selection__account_daybook_report__target_move__posted
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_daybook
+msgid "Posted Entries"
+msgstr "Lançamentos publicados"
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.account_report_bankbook_view
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.account_report_cashbook_view
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.account_report_daybook_view
+msgid "Print"
+msgstr "Imprimir"
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_daybook
+msgid "Ref"
+msgstr "Ref."
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.account_report_bankbook_view
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.account_report_cashbook_view
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.account_report_daybook_view
+msgid "Report Options"
+msgstr "Opções do relatório"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_bankbook_report__sortby
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_cashbook_report__sortby
+msgid "Sort by"
+msgstr "Ordenar por"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_bankbook_report__date_from
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_cashbook_report__date_from
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_daybook_report__date_from
+msgid "Start Date"
+msgstr "Data Inicial"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_bankbook_report__target_move
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_cashbook_report__target_move
+#: model:ir.model.fields,field_description:ghx_account_daily_reports.field_account_daybook_report__target_move
+msgid "Target Moves"
+msgstr "Movimentos considerados"
+
+#. module: ghx_account_daily_reports
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_bankbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_cashbook
+#: model_terms:ir.ui.view,arch_db:ghx_account_daily_reports.report_daybook
+msgid "Until"
+msgstr "Até"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields.selection,name:ghx_account_daily_reports.selection__account_bankbook_report__display_account__not_zero
+#: model:ir.model.fields.selection,name:ghx_account_daily_reports.selection__account_cashbook_report__display_account__not_zero
+msgid "With balance is not equal to 0"
+msgstr "Com saldo diferente de 0"
+
+#. module: ghx_account_daily_reports
+#: model:ir.model.fields.selection,name:ghx_account_daily_reports.selection__account_bankbook_report__display_account__movement
+#: model:ir.model.fields.selection,name:ghx_account_daily_reports.selection__account_cashbook_report__display_account__movement
+msgid "With movements"
+msgstr "Com movimentos"

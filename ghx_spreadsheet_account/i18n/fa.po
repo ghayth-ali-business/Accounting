@@ -1,0 +1,942 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ghx_spreadsheet_account
+#: model:ir.module.module,description:base.module_om_spreadsheet_account
+msgid ""
+"\n"
+"Spreadsheet dashboards for accounting in the Dashboards app of Odoo 20 Community Edition: the key figures of the\n"
+"year, the profit and loss by month, the balance sheet with its ratios, the receivables and payables by age and the\n"
+"bank and cash movements, all computed from the account types so that they work with any chart of accounts.\n"
+msgstr ""
+"\n"
+"داشبوردهای صفحه‌گسترده حسابداری در برنامه داشبوردهای اودو 20 Community Edition: ارقام کلیدی\n"
+"سال، سود و زیان ماهانه، ترازنامه با نسبت‌های آن، دریافتنی‌ها و پرداختنی‌ها بر اساس سن و\n"
+"گردش بانک و صندوق، همه بر اساس انواع حساب محاسبه می‌شوند تا با هر جدول حسابی کار کنند.\n"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid " to "
+msgstr " تا "
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid ", compared with "
+msgstr "، در مقایسه با "
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+#: model:ir.model.fields.selection,name:ghx_spreadsheet_account.selection__om_spreadsheet_aged_balance__bucket__1_30
+msgid "1-30 Days"
+msgstr "1-30 روز"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+#: model:ir.model.fields.selection,name:ghx_spreadsheet_account.selection__om_spreadsheet_aged_balance__bucket__31_60
+msgid "31-60 Days"
+msgstr "31-60 روز"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+#: model:ir.model.fields.selection,name:ghx_spreadsheet_account.selection__om_spreadsheet_aged_balance__bucket__61_90
+msgid "61-90 Days"
+msgstr "61-90 روز"
+
+#. module: ghx_spreadsheet_account
+#: model:ir.model.fields,field_description:ghx_spreadsheet_account.field_om_spreadsheet_aged_balance__account_id
+msgid "Account"
+msgstr "حساب"
+
+#. module: ghx_spreadsheet_account
+#: model:spreadsheet.dashboard,name:ghx_spreadsheet_account.dashboard_accounting_overview
+msgid "Accounting Overview"
+msgstr "نمای کلی حسابداری"
+
+#. module: ghx_spreadsheet_account
+#: model:ir.module.module,summary:base.module_om_spreadsheet_account
+msgid ""
+"Accounting dashboards in the Dashboards app of Odoo 20 Community: overview, "
+"profit and loss, balance sheet, receivables and payables, bank and cash"
+msgstr ""
+"داشبوردهای حسابداری در برنامه داشبوردهای اودو 20 Community: نمای کلی، سود و "
+"زیان، ترازنامه، دریافتنی‌ها و پرداختنی‌ها، بانک و صندوق"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+#: model:ir.model.fields,field_description:ghx_spreadsheet_account.field_om_spreadsheet_aged_balance__bucket
+msgid "Age"
+msgstr "سن"
+
+#. module: ghx_spreadsheet_account
+#: model:ir.model,name:ghx_spreadsheet_account.model_om_spreadsheet_aged_balance
+msgid "Aged Balance"
+msgstr "تراز سنی"
+
+#. module: ghx_spreadsheet_account
+#: model:ir.model.fields,field_description:ghx_spreadsheet_account.field_om_spreadsheet_aged_balance__amount_residual
+msgid "Amount Due"
+msgstr "مقدار سررسید"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+msgid "Amount to reconcile"
+msgstr "مقدار قابل تطبیق"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Assets"
+msgstr "دارایی ها"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_sample_dashboard.json:0
+msgid "Assets, Liabilities and Equity"
+msgstr "دارایی‌ها، بدهی‌ها و حقوق صاحبان سهام"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: model:spreadsheet.dashboard,name:ghx_spreadsheet_account.dashboard_balance_sheet
+msgid "Balance Sheet"
+msgstr "ترازنامه"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Balance at "
+msgstr "تراز در "
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+msgid "Balance by Account"
+msgstr "تراز بر اساس حساب"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_sample_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: model:spreadsheet.dashboard,name:ghx_spreadsheet_account.dashboard_bank_cash
+msgid "Bank and Cash"
+msgstr "بانک و صندوق"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_sample_dashboard.json:0
+msgid "Bank and Cash Balance"
+msgstr "تراز بانک و صندوق"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+msgid "Bank and cash balance"
+msgstr "تراز بانک و صندوق"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+msgid "Billed"
+msgstr "صورتحساب‌شده"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Capital and Reserves"
+msgstr "سرمایه و اندوخته‌ها"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_sample_dashboard.json:0
+msgid "Cash In"
+msgstr "ورود وجه نقد"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_sample_dashboard.json:0
+msgid "Cash In and Out by Month"
+msgstr "ورود و خروج وجه نقد بر اساس ماه"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_sample_dashboard.json:0
+msgid "Cash Out"
+msgstr "خروج وجه نقد"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+msgid "Cash in"
+msgstr "ورود وجه نقد"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+msgid "Cash out"
+msgstr "خروج وجه نقد"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Change"
+msgstr "تغییر"
+
+#. module: ghx_spreadsheet_account
+#: model:ir.model.fields,field_description:ghx_spreadsheet_account.field_om_spreadsheet_aged_balance__company_id
+msgid "Company"
+msgstr "شرکت"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Compare With"
+msgstr "مقایسه با"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Compare with"
+msgstr "مقایسه با"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Compared with"
+msgstr "در مقایسه با"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Comparison"
+msgstr "مقایسه"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Comparison end"
+msgstr "پایان مقایسه"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Comparison fiscal year start"
+msgstr "شروع سال مالی مقایسه"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Comparison start"
+msgstr "شروع مقایسه"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Cost of Revenue"
+msgstr "هزینه درآمد"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Credit Cards"
+msgstr "کارت‌های اعتباری"
+
+#. module: ghx_spreadsheet_account
+#: model:ir.model.fields,field_description:ghx_spreadsheet_account.field_om_spreadsheet_aged_balance__currency_id
+msgid "Currency"
+msgstr "ارز"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Current Assets"
+msgstr "دارایی های جاری"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Current Liabilities"
+msgstr "بدهی های جاری"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_sample_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_sample_dashboard.json:0
+msgid "Current Ratio"
+msgstr "نسبت جاری"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Current Year Earnings"
+msgstr "درآمدهای سال جاری"
+
+#. module: ghx_spreadsheet_account
+#: model:ir.model.fields.selection,name:ghx_spreadsheet_account.selection__om_spreadsheet_aged_balance__partner_type__customer
+msgid "Customer"
+msgstr "مشتری"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+msgid "Customers"
+msgstr "مشتریان"
+
+#. module: ghx_spreadsheet_account
+#: model:ir.model.fields,field_description:ghx_spreadsheet_account.field_om_spreadsheet_aged_balance__date
+msgid "Date"
+msgstr "تاریخ"
+
+#. module: ghx_spreadsheet_account
+#: model:ir.model.fields,field_description:ghx_spreadsheet_account.field_om_spreadsheet_aged_balance__days_overdue
+msgid "Days Overdue"
+msgstr "روزهای سررسید گذشته"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_sample_dashboard.json:0
+msgid "Days Payables Outstanding"
+msgstr "دوره پرداخت بدهی‌ها (روز)"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_sample_dashboard.json:0
+msgid "Days Sales Outstanding"
+msgstr "دوره وصول مطالبات (روز)"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+msgid "Days elapsed in the fiscal year"
+msgstr "روزهای سپری‌شده از سال مالی"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_sample_dashboard.json:0
+msgid "Debt to Equity"
+msgstr "نسبت بدهی به حقوق صاحبان سهام"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Depreciation"
+msgstr "استهلاک"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Description"
+msgstr "توصیف"
+
+#. module: ghx_spreadsheet_account
+#: model:ir.model.fields,field_description:ghx_spreadsheet_account.field_account_move_line__display_name
+#: model:ir.model.fields,field_description:ghx_spreadsheet_account.field_om_spreadsheet_aged_balance__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: ghx_spreadsheet_account
+#: model:ir.model.fields,field_description:ghx_spreadsheet_account.field_om_spreadsheet_aged_balance__date_maturity
+msgid "Due Date"
+msgstr "تاریخ سررسید"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "End"
+msgstr "پایان"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Equity"
+msgstr "حقوق صاحبان سهام"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_sample_dashboard.json:0
+msgid "Expenses"
+msgstr "هزینه ها"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+msgid "First month"
+msgstr "ماه اول"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Fiscal year start"
+msgstr "شروع سال مالی"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Fixed Assets"
+msgstr "دارایی های ثابت"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "From"
+msgstr "از"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/static/src/om_accounting_functions.js:0
+msgid ""
+"Get the balance of the accounts of the given types over a period, for the "
+"selected companies."
+msgstr ""
+"دریافت تراز حساب‌های انواع داده‌شده در یک دوره، برای شرکت‌های انتخاب‌شده."
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/static/src/om_accounting_functions.js:0
+msgid "Give at least one account type."
+msgstr "حداقل یک نوع حساب وارد کنید."
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Gross Margin"
+msgstr "حاشیه سود"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_sample_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Gross Profit"
+msgstr "سود ناخالص"
+
+#. module: ghx_spreadsheet_account
+#: model:ir.model.fields,field_description:ghx_spreadsheet_account.field_om_spreadsheet_aged_balance__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "In the period"
+msgstr "در دوره"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_sample_dashboard.json:0
+msgid "Income, Expenses and Net Profit by Month"
+msgstr "درآمد، هزینه‌ها و سود خالص بر اساس ماه"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+msgid "Invoiced"
+msgstr "فاکتور شده"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_sample_dashboard.json:0
+msgid "Invoiced and Billed by Month"
+msgstr "فاکتورشده و صورتحساب‌شده بر اساس ماه"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+msgid "Journal"
+msgstr "روزنامه"
+
+#. module: ghx_spreadsheet_account
+#: model:ir.model.fields,field_description:ghx_spreadsheet_account.field_om_spreadsheet_aged_balance__move_id
+msgid "Journal Entry"
+msgstr "داده روزنامه"
+
+#. module: ghx_spreadsheet_account
+#: model:ir.model,name:ghx_spreadsheet_account.model_account_move_line
+#: model:ir.model.fields,field_description:ghx_spreadsheet_account.field_om_spreadsheet_aged_balance__move_line_id
+msgid "Journal Item"
+msgstr "آیتم روزنامه"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+msgid "Key figures"
+msgstr "ارقام کلیدی"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Last Year"
+msgstr "سال قبل"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Liabilities"
+msgstr "بدهی‌ها"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+msgid "Month"
+msgstr "ماه"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Months in the period"
+msgstr "ماه‌های دوره"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+msgid "Net"
+msgstr "خالص"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Net Margin"
+msgstr "حاشیه سود خالص"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_sample_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Net Profit"
+msgstr "سود خالص"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Non-current Assets"
+msgstr "دارایی های غیر جاری"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Non-current Liabilities"
+msgstr "بدهی های غیر جاری"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+#: model:ir.model.fields.selection,name:ghx_spreadsheet_account.selection__om_spreadsheet_aged_balance__bucket__not_due
+msgid "Not Due"
+msgstr "سررسید نشده"
+
+#. module: ghx_spreadsheet_account
+#: model:ir.module.module,shortdesc:base.module_om_spreadsheet_account
+msgid "Odoo 20 Accounting Dashboards"
+msgstr "داشبوردهای حسابداری اودو 20"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_sample_dashboard.json:0
+msgid "Open Balances by Age"
+msgstr "ترازهای باز بر اساس سن"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Operating Expenses"
+msgstr "هزینه‌های عملیاتی"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Other Expenses"
+msgstr "سایر هزینه‌ها"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Other Income"
+msgstr "دیگر درآمدها"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+#: model:ir.model.fields.selection,name:ghx_spreadsheet_account.selection__om_spreadsheet_aged_balance__bucket__over_90
+msgid "Over 90 Days"
+msgstr "بیش از 90 روز"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+msgid "Overdue"
+msgstr "سررسید گذشته"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+#: model:ir.model.fields,field_description:ghx_spreadsheet_account.field_om_spreadsheet_aged_balance__partner_id
+msgid "Partner"
+msgstr "همکار"
+
+#. module: ghx_spreadsheet_account
+#: model:ir.model.fields,field_description:ghx_spreadsheet_account.field_om_spreadsheet_aged_balance__partner_type
+msgid "Partner Type"
+msgstr "نوع همکار"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_sample_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_sample_dashboard.json:0
+msgid "Payables"
+msgstr "پرداختنی‌ها"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+msgid "Period"
+msgstr "دوره"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+msgid "Period start"
+msgstr "شروع دوره"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Prepayments"
+msgstr "پیش پرداخت ها"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Previous Period"
+msgstr "دوره قبل"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Previous Years Unallocated Earnings"
+msgstr "سود تخصیص‌نیافته سال‌های قبل"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Previous period"
+msgstr "دوره قبل"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+#: model:spreadsheet.dashboard,name:ghx_spreadsheet_account.dashboard_profit_and_loss
+msgid "Profit and Loss"
+msgstr "سود و زیان"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+msgid "Purchases of the fiscal year"
+msgstr "خریدهای سال مالی"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_sample_dashboard.json:0
+msgid "Quick Ratio"
+msgstr "نسبت آنی"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Ratios"
+msgstr "نسبت‌ها"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_sample_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_sample_dashboard.json:0
+msgid "Receivables"
+msgstr "دریافتنی‌ها"
+
+#. module: ghx_spreadsheet_account
+#: model:spreadsheet.dashboard,name:ghx_spreadsheet_account.dashboard_receivables_payables
+msgid "Receivables and Payables"
+msgstr "دریافتنی‌ها و پرداختنی‌ها"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_sample_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Revenue"
+msgstr "درآمد"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_sample_dashboard.json:0
+msgid "Revenue and Expenses by Month"
+msgstr "درآمد و هزینه‌ها بر اساس ماه"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+msgid "Revenue of the fiscal year"
+msgstr "درآمد سال مالی"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Same Period Last Year"
+msgstr "دوره مشابه سال قبل"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/static/src/om_accounting_functions.js:0
+msgid "Set to TRUE to include unposted entries."
+msgstr "برای شامل کردن داده‌های ثبت‌نشده روی TRUE تنظیم کنید."
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Start"
+msgstr "شروع"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Structure"
+msgstr "ساختار"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/static/src/om_accounting_functions.js:0
+msgid "The account types, separated by a comma, e.g. \"income,income_other\"."
+msgstr "انواع حساب، جداشده با کاما، مثلاً \"income,income_other\"."
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/static/src/om_accounting_functions.js:0
+msgid "The first day. Empty: from the beginning."
+msgstr "اولین روز. خالی: از ابتدا."
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/static/src/om_accounting_functions.js:0
+msgid "The last day. Empty: up to now."
+msgstr "آخرین روز. خالی: تا اکنون."
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "To"
+msgstr "تا"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+msgid "To Reconcile by Journal"
+msgstr "برای تطبیق بر اساس روزنامه"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+msgid "Top Overdue Customers"
+msgstr "مشتریان با بیشترین بدهی سررسید گذشته"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+msgid "Top Overdue Vendors"
+msgstr "فروشندگان با بیشترین بدهی سررسید گذشته"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+msgid "Total"
+msgstr "جمع کل:"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_sample_dashboard.json:0
+msgid "Total Assets"
+msgstr "جمع دارایی‌ها"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Total Current Assets"
+msgstr "جمع دارایی‌های جاری"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Total Current Liabilities"
+msgstr "جمع بدهی‌های جاری"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_sample_dashboard.json:0
+msgid "Total Equity"
+msgstr "جمع حقوق صاحبان سهام"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Total Expenses"
+msgstr "جمع هزینه‌ها"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/profit_and_loss_dashboard.json:0
+msgid "Total Income"
+msgstr "جمع درآمد"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_sample_dashboard.json:0
+msgid "Total Liabilities"
+msgstr "جمع بدهی‌ها"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+msgid "Total Liabilities and Equity"
+msgstr "جمع بدهی‌ها و حقوق صاحبان سهام"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_sample_dashboard.json:0
+msgid "Transactions to Reconcile"
+msgstr "تراکنش‌های قابل تطبیق"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+msgid "Transactions to reconcile"
+msgstr "تراکنش‌های قابل تطبیق"
+
+#. module: ghx_spreadsheet_account
+#: model:ir.model.fields.selection,name:ghx_spreadsheet_account.selection__om_spreadsheet_aged_balance__partner_type__vendor
+msgid "Vendor"
+msgstr "فروشنده"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+msgid "Vendors"
+msgstr "فروشندگان"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/bank_cash_sample_dashboard.json:0
+msgid "amount"
+msgstr "مقدار"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/receivables_payables_sample_dashboard.json:0
+msgid "overdue"
+msgstr "سررسید گذشته"
+
+#. module: ghx_spreadsheet_account
+#. odoo-javascript
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/accounting_overview_sample_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_dashboard.json:0
+#: code:addons/ghx_spreadsheet_account/data/files/balance_sheet_sample_dashboard.json:0
+msgid "vs comparison"
+msgstr "در مقابل مقایسه"

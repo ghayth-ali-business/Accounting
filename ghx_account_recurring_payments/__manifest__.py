@@ -1,32 +1,23 @@
-# -*- coding: utf-8 -*-
-# Part of Odoo. See LICENSE file for full copyright and licensing details.
-
 {
-    'name': 'Recurring Payments',
-    'author': 'HEXolution DX',
-    'category': 'Accounting',
-    'version': '1.0.0',
-    'description': """Recurring Payments provides recurring payment templates and payment scheduling for Odoo 17 Community.""",
-    'summary': 'Recurring payment templates and payment scheduling for Odoo 17 Community.',
-    'sequence': 11,
-    'website': 'https://hex-solution.com/',
+    'name': 'HEXolution Recurring Payment',
+    'author': 'HEXolution DX, Odoo Mates',
     'maintainer': 'HEXolution DX',
+    'website': 'https://hex-solution.com/',
     'support': 'support@hex-solution.com',
-    'contributors': [
-        'Ghayth Ali <ghayth.ali@hex-solution.com>',
-        'Moustafe Ali <moustafa.ali.engineer@gmail.com>',
-        'Saleh Ali <saleh.ali.engineer@gmail.com>',
-    ],
-    'depends': ['account'],
+    'category': 'Accounting',
+    'version': '20.0.1.1.2',
+    'description': """Odoo 20 Recurring Payment, Recurring Payment In Odoo, Odoo 20 Accounting""",
+    'summary': 'Use recurring payments to handle periodically repeated payments',
+    'sequence': 11,
+    'depends': ['account', 'mail'],
     'license': 'LGPL-3',
-    'price': 0.0,
-    'currency': 'USD',
     'data': [
         'data/sequence.xml',
         'data/recurring_cron.xml',
-        'security/ir.model.access.csv',
+        'data/mail_activity_type_data.xml',
+        'security/ir.access.csv',
         'views/recurring_template_view.xml',
-        'views/recurring_payment_view.xml'
+        'views/recurring_payment_view.xml',
+        'views/auto_post_views.xml',
     ],
-    'images': [],
 }

@@ -1,0 +1,25 @@
+{
+    'name': 'HEXolution Cash Forecast',
+    'version': '20.0.1.0.4',
+    'category': 'Accounting',
+    'summary': 'Forecast the cash balance by week or month from the invoices, bills and expected payments',
+    'description': """
+Cash forecast: starting from the bank and cash balance of today, the receipts and payments expected by week or
+by month from the due dates of the open customer invoices and vendor bills, the payments not yet in the bank,
+the recurring payments and the expected items entered by hand (salaries, rent, loans, taxes...).
+    """,
+    'sequence': '1',
+    'author': 'HEXolution DX, Odoo Mates',
+    'maintainer': 'HEXolution DX',
+    'website': 'https://hex-solution.com/',
+    'support': 'support@hex-solution.com',
+    'license': 'LGPL-3',
+    'depends': ['account'],
+    'data': [
+        'security/ir.access.csv',
+        'views/cash_forecast_item_views.xml',
+        'wizard/cash_forecast_report_views.xml',
+        'report/report_style.xml',
+        'report/report_cash_forecast.xml',
+    ],
+}
