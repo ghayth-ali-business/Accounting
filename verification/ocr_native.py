@@ -1,7 +1,10 @@
 """Import the supplied scanned PDF and photographed bill through native OCR."""
 import json
 import os
+from io import BytesIO
 from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont
 
 from odoo.tools import config
 
@@ -29,11 +32,15 @@ cases = [
 ]
 evidence = []
 for filename, mimetype, vendor, ref, date, currency, untaxed, percent, tax, total in cases:
-    partner = env["res.partner"].create({"name": vendor, "is_company": True})
-    env["account.tax"].create({
-        "name": f"Parity OCR Purchase {percent}%", "amount": percent,
-        "amount_type": "percent", "type_tax_use": "purchase", "company_id": company.id,
-    })
+    partner = env["res.partner"].search([("name", "=", vendor)], limit=1)
+    if not partner:
+        partner = env["res.partner"].create({"name": vendor, "is_company": True})
+    tax_name = f"Parity OCR Purchase {percent}%"
+    if not env["account.tax"].search_count([("company_id", "=", company.id), ("name", "=", tax_name)]):
+        env["account.tax"].create({
+            "name": tax_name, "amount": percent, "amount_type": "percent",
+            "type_tax_use": "purchase", "company_id": company.id,
+        })
     attachment = env["ir.attachment"].create({
         "name": filename, "raw": (samples / filename).read_bytes(), "mimetype": mimetype,
     })
@@ -54,8 +61,35 @@ for filename, mimetype, vendor, ref, date, currency, untaxed, percent, tax, tota
     assert bill.om_ocr_data["source"] == "ocr"
     assert bill.state == "draft"
 
-(runtime / "native-ocr.json").write_text(json.dumps(evidence, indent=2, default=str), encoding="utf-8")
 for case in evidence:
     assert case["expected"] == case["observed"], case
 assert evidence[1]["review"], evidence[1]
-print("Scanned PDF and photo matched the source values through native OCR.")
+
+# A separate raster fixture leaves the date order ambiguous and omits the bill number.
+image = Image.new("RGB", (1700, 900), "white")
+ImageDraw.Draw(image).multiline_text(
+    (70, 70), "Lakeside Catering\nINVOICE\nInvoice Date: 04/03/2026\n\n"
+    "Description                Amount\nConsulting services          42.00\n\nTotal USD 42.00",
+    font=ImageFont.truetype("DejaVuSansMono.ttf", 42) if os.name != "nt" else
+    ImageFont.truetype(str(Path(os.environ["WINDIR"], "Fonts", "consola.ttf")), 42),
+    fill="black", spacing=18,
+)
+buffer = BytesIO()
+image.save(buffer, format="PNG")
+attachment = env["ir.attachment"].create({
+    "name": "ambiguous-bill.png", "raw": buffer.getvalue(), "mimetype": "image/png",
+})
+reviewed = journal.with_context(default_move_type="in_invoice")._create_document_from_attachment(attachment.ids)
+assert reviewed.om_ocr_data["source"] == "ocr"
+assert reviewed.state == "draft" and not reviewed.ref
+assert "Bill Date" in reviewed.om_ocr_to_check, reviewed.om_ocr_to_check
+evidence.append({
+    "input": "ambiguous-bill.png", "inferred_date": str(reviewed.invoice_date),
+    "review": reviewed.om_ocr_to_check, "state": reviewed.state,
+})
+reviewed.write({"invoice_date": "2026-03-04", "ref": "LC-MANUAL-01"})
+assert reviewed.state == "draft" and str(reviewed.invoice_date) == "2026-03-04" and reviewed.ref == "LC-MANUAL-01"
+evidence[-1]["reviewed_date"] = str(reviewed.invoice_date)
+evidence[-1]["reviewed_reference"] = reviewed.ref
+(runtime / "native-ocr.json").write_text(json.dumps(evidence, indent=2, default=str), encoding="utf-8")
+print("Scanned PDF and photo matched the source values. An ambiguous date was flagged and corrected in draft.")
