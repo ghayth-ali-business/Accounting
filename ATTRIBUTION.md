@@ -4,6 +4,8 @@ The add-on source, translations, tests and runtime assets were adapted from the 
 
 HEXolution DX maintains this distribution. GHX work includes namespace integration, dependency declarations, the suite icon, support settings and verification tooling. Upstream headers, manifest author credits and relevant source notices remain with the inherited material.
 
+The source package credits Odoo Mates (<odoomates@gmail.com>) as its contributor and original maintainer.
+
 | Upstream author credit | GHX modules |
 |---|---|
 | Odoo Mates and Odoo S.A. | `ghx_account_accountant`, `ghx_account_pdf_reports`, `ghx_account_asset`, `ghx_account_budget`, `ghx_account_fiscal_year`, `ghx_account_followup` |

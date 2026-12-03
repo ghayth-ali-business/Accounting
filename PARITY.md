@@ -34,6 +34,7 @@ The dependencies below are direct. Names without a `ghx_` prefix are Odoo Commun
 - The 17.0 Account Groups menu referenced the retired `account.group` model. Odoo 20 Community uses the chart's parent accounts. The Odoo 20 journal-entry PDF and its tax summary are provided by the separate print module.
 - The former Settings promo blocks were replaced by HEXolution support. The reference's advertised Dynamic Reports and separate full financial Excel package are outside the 20 add-ons. The suite ships the spreadsheet dashboards and XLSX customer/vendor statements that are present in the reference.
 - Cross-module XML IDs, resource paths, translations, runtime imports, report model names and the XLSX endpoint use the GHX namespace. Local XML IDs within modules, stable model fields and upstream JS registry keys retain their names where the module qualifier does not change.
+- The spreadsheet builder preserves the upstream UUID seed so all eight published dashboards rebuild with exactly the shipped IDs. This string is independent of the add-on namespace and also keeps the shipped samples compatible.
 
 ## Reference finding
 

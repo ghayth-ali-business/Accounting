@@ -23,8 +23,9 @@ INTEGER_FORMAT = '#,##0'
 
 
 def stable_id(*parts):
-    """ The same id on every build, so that the files only change when the dashboards do. """
-    return str(uuid.uuid5(uuid.NAMESPACE_URL, 'ghx_spreadsheet_account/' + '/'.join(str(p) for p in parts)))
+    """Keep the deterministic IDs used by the shipped dashboards and samples."""
+    # This upstream string is a UUID seed, independent of the installed module name.
+    return str(uuid.uuid5(uuid.NAMESPACE_URL, 'om_spreadsheet_account/' + '/'.join(str(p) for p in parts)))
 
 
 def col_name(index):
