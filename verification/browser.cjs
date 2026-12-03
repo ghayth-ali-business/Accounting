@@ -69,7 +69,7 @@ async function featureViews(page, origin, module, fiscalYear) {
         [module("account_budget") + ".action_account_budget", ".o_list_view,.o_kanban_view"],
         [fiscalYear + ".action_account_period_closing", ".o_list_view,.o_kanban_view"],
         [fiscalYear + ".action_view_change_lock_date", ".o_form_view"],
-        [module("account_recurring_payments") + ".action_account_recurring_payment", ".o_list_view,.o_kanban_view"],
+        [module("recurring_payments") + ".action_account_recurring_payment", ".o_list_view,.o_kanban_view"],
         [module("account_daily_reports") + ".action_account_daybook_menu", ".o_form_view"],
         [module("account_followup") + ".action_customer_followup", ".o_list_view,.o_kanban_view"],
         [module("account_bank_statement_import") + ".action_statement_import", ".o_form_view"],
@@ -137,7 +137,10 @@ async function run(browser, runtime, suite) {
     const password = fs.readFileSync(path.join(runtime, "browser-password.local"), "utf8").trim();
     const evidence = path.join(runtime, suite, "data");
     const origin = "http://127.0.0.1:" + fixture.port;
-    const module = (name) => (isGhx ? "ghx_" : "om_") + name;
+    const module = (name) => {
+        if (isGhx && name === "recurring_payments") return "ghx_account_recurring_payments";
+        return (isGhx ? "ghx_" : "om_") + name;
+    };
     const pdfModule = isGhx ? "ghx_account_pdf_reports" : "accounting_pdf_reports";
     const page = await login(browser, origin, password, "parity-accountant");
     const errors = [];
