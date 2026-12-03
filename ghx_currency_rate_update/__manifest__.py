@@ -1,6 +1,6 @@
 {
     'name': 'HEXolution Automatic Currency Rates',
-    'version': '20.0.1.1.3',
+    'version': '20.0.1.1.4',
     'category': 'Accounting',
     'summary': 'Update the exchange rates automatically from the European Central Bank, Frankfurter, '
                'Open Exchange Rates, ExchangeRate-API or the official rates of 36 central banks',
@@ -20,7 +20,11 @@ main one does not quote.
     'depends': ['account', 'mail'],
     'data': [
         'data/ir_cron.xml',
+        'views/account_move_views.xml',
         'views/res_config_settings_views.xml',
         'views/res_currency_views.xml',
     ],
+    'assets': {
+        'web.assets_backend': ['ghx_currency_rate_update/static/src/invoice_exchange_rate.js'],
+    },
 }
